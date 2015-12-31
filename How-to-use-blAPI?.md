@@ -1,6 +1,6 @@
 There are 4 public methods at the momement (and these are the only you should worry about) and (obviously) constructor:
 
-## ######constructor
+## constructor
 Constructor requires only one argument - $game. It must be a shorthand of one of supported games or "unknown" if you don't want to load  all of config files now. 
 Supported games are: 
 
@@ -32,7 +32,7 @@ $game*  | String, supported values: bf4, bfh
 $blapi_light | False by default, if true, blAPI will use only one, crucial config file
 $logs | False by default, if true, blAPI will log stuff to a text file
 
-######setGame($game)
+## setGame($game)
 This method allows you to set or change the game you want to recieve the data from. This can be set when constructing a new object too. So you can use one of two ways to set the game: 
   ```php
   $blapi = new blAPI('bf4');
@@ -55,7 +55,7 @@ Argument     | Data
 $game*  | String, supported values: bf4, bfh
 $blapi_light | False by default, if true, blAPI will use only one, crucial config file
 
-######getServerData($server_url, $json = false, $human_friendly = false)
+## getServerData($server_url, $json = false, $human_friendly = false)
 
 This method returns an array or JSON object (based on $json value) with data about one multiplayer server. There are 3 arguments, only first is obligatory - it's $server_url. This variable must contain a full URL of server, for example:
 ```
@@ -82,7 +82,7 @@ $server_url* | Contains string with full server URL
 $json | *False by default.* Can be *true* or *false*. If true, method will return JSON object. If false - associative array
 $human_friendly | *False by default.* Can be *true* or *false*. If true, method will return JSON/array with correct names of maps, correct preset names - like on the right side of picture. E.g. instead of XP_002 there will be "Nansha Strike".
 
-######getPlayerData($player_id, $json = false, $human_friendly = false, $big = false)
+## getPlayerData($player_id, $json = false, $human_friendly = false, $big = false)
 
 Returns an array or JSON object (based on $json value) with data about one player (actually one soldier). 4 arguments, only first is obligatory - $player_id. Must contain soldier ID, to get this number go to somebody's Battlelog profile. Then choose a soldier (or agent in BFH) - bam, we've got the URL.
 ```
@@ -116,7 +116,7 @@ $json | *False by default.* Can be *true* or *false*. If true, method will retur
 $human_friendly | *False by default.* Can be *true* or *false*. If true, method will return JSON/array with correct names of maps, correct preset names - like on the right side of picture. E.g. instead of 34359738368 there will be "Chain Link". **WORKS ONLY WITH $big = false - even if true is passed, method will return raw data, like on the left side of the picture at the beginning**
 $big | *False by default.* If true, method will use other URL and return way more data. Look above for more information. **IF TRUE, WILL NOT WORK WITH $human_friendly**
 
-######getBattleReport($report_id, $json = false, $human_friendly = false)
+## getBattleReport($report_id, $json = false, $human_friendly = false)
 
 Returns array or JSON object (based on $json variable) with data about one battlereport. There are 3 arguments, only first is obligatory. You probably know two others, as you probably read whole of this readme. In fact, these two will cause the same things as in getPlayerData() and getServerData().
 
@@ -142,7 +142,7 @@ Argument     | Data
 $report_id* | Must contain an ID of battlereport
 $json | *False by default.* Can be *true* or *false*. If true, method will return JSON object. If false - associative array
 $human_friendly | False by default.* Can be *true* or *false*. If true, method will return JSON/array with correct names of maps, correct preset names - like on the right side of picture. E.g. instead of XP_002 there will be "Nansha Strike".
-###I don't want to load all of those config files!
+## I don't want to load all of those config files!
 
 That's OK. If you want to use the "light" version of blAPI, just pass true after chosen game.
 ```php
