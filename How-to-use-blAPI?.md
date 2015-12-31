@@ -32,7 +32,7 @@ $game*  | String, supported values: bf4, bfh
 $blapi_light | False by default, if true, blAPI will use only one, crucial config file
 $logs | False by default, if true, blAPI will log stuff to a text file
 
-## setGame($game)
+## setGame($game, $blapi_light)
 This method allows you to set or change the game you want to recieve the data from. This can be set when constructing a new object too. So you can use one of two ways to set the game: 
   ```php
   $blapi = new blAPI('bf4');
