@@ -1,6 +1,6 @@
 There are 4 public methods at the momement (and these are the only you should worry about) and (obviously) constructor:
 
-######constructor
+## ######constructor
 Constructor requires only one argument - $game. It must be a shorthand of one of supported games or "unknown" if you don't want to load  all of config files now. 
 Supported games are: 
 
